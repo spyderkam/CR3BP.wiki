@@ -35,7 +35,7 @@ so with these new masses I now have a normalized relationship between the two bo
 \begin{equation}
     \Omega = \frac{G(m_2 + m_1)}{r^3_{12}} \label{kepler}
 \end{equation}
-where $r_{12}$ is the distance between the two primary masses. Now that I am working in a non-inertial frame of reference, we know that for uniform circular motion the acceleration is,
+where $r_{12}$ is the distance between the two primary masses. Now that I am working in a non-inertial frame of reference, I know that for uniform circular motion the acceleration is,
 \begin{equation}
     a=\frac{v^2}{r}={\Omega^2r}
 \end{equation}
