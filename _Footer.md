@@ -1,0 +1,1 @@
+_Who said classical mechanics isn't beautiful?_
