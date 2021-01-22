@@ -105,5 +105,5 @@ To use the results found above in order to find the two-dimensional motion of th
     
 ## References
 &nbsp;&nbsp;&nbsp;&nbsp; [1] *Lagrange Point* (2020), Wikipedia, retrieved on 10/01/2020 from [https://en.wikipedia.org/wiki/Lagrange_point](https://en.wikipedia.org/wiki/Lagrange_point). <br>
-&nbsp;&nbsp; [2] Nkosi N. Trim, *Visualizing Solutions of the Circular Restricted Three-Body Problem*, Rutgers
+&nbsp;&nbsp;&nbsp;&nbsp; [2] Nkosi N. Trim, *Visualizing Solutions of the Circular Restricted Three-Body Problem*, Rutgers
 University, 2008.
