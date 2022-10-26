@@ -3,10 +3,7 @@
 *Please enable [MathJax Plugin for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima?hl=en) or similiar to view $\LaTeX$.*
 
 ## Introduction
-
-$ m < 4 $
-
-When trying to find the motion of a comet (mass $m_3$) in the three-body system including the Earth and the Sun (masses $m_2$ and $m_1$ respectively), the mass of the comet is much smaller than the other two; i.e., $ m _3 << m _2 < m _1 $. Because of this the 3-body problem is a restricted 3 body problem; furthermore, since the two larger masses rotate about common center of mass this case is called a circular restricted three-body problem (CR3BP).
+When trying to find the motion of a comet (mass $m_3$) in the three-body system including the Earth and the Sun (masses $m_2$ and $m_1$ respectively), the mass of the comet is much smaller than the other two; i.e., $ m _3 \ll m _2 < m _1 $. Because of this the 3-body problem is a restricted 3 body problem; furthermore, since the two larger masses rotate about common center of mass this case is called a circular restricted three-body problem (CR3BP).
 
 &nbsp;&nbsp;&nbsp;&nbsp; If the comet's position is $\vec{r}$ then the total force exerted on it is,
 \begin{equation}
@@ -20,7 +17,7 @@ To normalize the problem start by redefining the distance between the primary ma
   \left| r_1 - r_2 \right| \equiv 1
 \end{equation}
 
-Since I am normalizing a problem which includes the concept of *barycenter*, it would only make sense to redefine the small primary mass (in this case the Earth) such that $0 < m_2 < 1$.
+Since I am normalizing a problem which includes the concept of *barycenter*, it would only make sense to redefine the small primary mass (in this case the Earth) such that $ 0 < m_2 < 1 $.
 \begin{equation}
     m_2\ \longrightarrow\ \frac{m_2}{m_1+m_2} \label{mu}
 \end{equation}
