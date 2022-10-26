@@ -6,7 +6,7 @@
 
 $ m < 4 $
 
-When trying to find the motion of a comet (mass $m_3$) in the three-body system including the Earth and the Sun (masses $m_2$ and $m_1$ respectively), the mass of the comet is much smaller than the other two; i.e. $m _3 << m_2 < m _1$. Because of this the 3 body problem is a restricted 3 body problem; furthermore, since the two larger masses rotate about common center of mass this case is called a circular restricted three-body problem (CR3BP).
+When trying to find the motion of a comet (mass $m_3$) in the three-body system including the Earth and the Sun (masses $m_2$ and $m_1$ respectively), the mass of the comet is much smaller than the other two; i.e. $m _3 << m_2 < m _1$. $m < 4$ Because of this the 3 body problem is a restricted 3 body problem; furthermore, since the two larger masses rotate about common center of mass this case is called a circular restricted three-body problem (CR3BP).
 
 &nbsp;&nbsp;&nbsp;&nbsp; If the comet's position is $\vec{r}$ then the total force exerted on it is,
 \begin{equation}
