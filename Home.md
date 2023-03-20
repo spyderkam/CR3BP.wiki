@@ -44,7 +44,7 @@ but since it is a rotating frame, the velocity changes by $\Delta v$ at each rot
     a &= \frac{(v+\Delta v)^2}{r} \\\\\\
     &= \frac{\Omega^2 r^2 + 2\Omega r\Delta v + \Delta v^2}{r} \\\\\\
     &= \Omega^2 r + 2\Omega \Delta v + {\frac{\Delta v^2}{r}} \label{line1} \\\\\\
-    &\approx \Omega^2 r + 2\Omega \Delta v
+    &\simeq \Omega^2 r + 2\Omega \Delta v
 \end{align}
 where the last term in line \eqref{line1} has been ignored because it is small relative to the other two terms.
 
